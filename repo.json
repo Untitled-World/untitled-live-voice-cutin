@@ -7,5 +7,5 @@
   "keyType": "bundle-name",
   "urlTemplate": "https://untitled-world.github.io/untitled-live-voice-cutin/{path}",
   "deliveryBaseUrl": "https://untitled-world.github.io/untitled-live-voice-cutin/",
-  "status": "planned"
+  "status": "ready"
 }
